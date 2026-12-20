@@ -2,7 +2,7 @@
 
 # Hi, I'm Huong 👋
 
-**Computer Science undergraduate at Minerva University · Class of 2029**
+**CS and Math undergraduate at Minerva University · Class of 2029**
 
 Algorithms · Systems · Machine Learning
 
@@ -12,9 +12,9 @@ Algorithms · Systems · Machine Learning
 
 ---
 
-I like understanding how things work beneath the interface: how an algorithm handles constraints, how model weights become executable computations, and how data moves through a working system. I am open to exploring new fields, contributing to real-world software systems.
+I like understanding how things work beneath the interface: how an algorithm handles constraints, how model weights become executable computations, and how data moves through a working system. I am open to exploring new fields and contributing to real-world software systems.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -42,9 +42,30 @@ FastAPI · Flask · Supabase
 
 React · Next.js · Vite · Tailwind CSS
 
-## 🔎 Selected Work
+## Experience
 
-### Sparse Adapter Support for llama.cpp
+### Software & AI Engineering Intern — The Salt Collections
+**PostgreSQL · Supabase · Python · Information Retrieval**
+
+Built a customer-support system for a hospitality business managing
+41 properties. Staff previously had to search across spreadsheets,
+property-management systems, and internal documents to answer guest questions.
+
+- Designed PostgreSQL schemas and synchronization pipelines to organize
+  property information, operational procedures, and 5,000+ historical
+  guest messages.
+- Built an embedding-based retrieval pipeline over property facts, FAQs,
+  and response templates; combined it with intent classification and
+  confidence-based routing to decide when to respond, follow a structured
+  workflow, or ask staff for help.
+- Tested the workflow on 100 real guest conversations before deployment.
+  The system automated responses for approximately 80% of eligible inquiries,
+  with human escalation for ambiguous, maintenance, damage, and
+  policy-sensitive requests.
+
+## Selected Work
+
+### Sparse Adapter Support for llama.cpp ([Open-Source Contribution](https://github.com/nganhuongg/ai301-github-contribution/blob/main/README.md))
 **C++ · Python · GGML · PyTorch**
 
 Worked on the path from Hugging Face model weights to C++ inference for sparse adapter architectures.
@@ -52,9 +73,7 @@ Worked on the path from Hugging Face model weights to C++ inference for sparse a
 - Extended HF-to-GGUF conversion, architecture metadata, and tensor loading.
 - Implemented sparse expert computation graphs and checked outputs against a PyTorch reference.
 
-[Implementation notes](https://github.com/nganhuongg/ai301-github-contribution/blob/main/README.md)
-
-### TraceForge — Multi-Agent Decision Provenance Platform
+### [TraceForge — Multi-Agent Decision Provenance Platform](https://github.com/ElijahUmana/traceforge)
 **Python · Neo4j · AWS Strands Agents · FastAPI · Next.js**
 
 A multi-agent credit-decision platform that captures agent reasoning, tool calls, and costs in a traceable provenance graph for auditing and debugging.
@@ -62,9 +81,7 @@ A multi-agent credit-decision platform that captures agent reasoning, tool calls
 - Contributed to a Neo4j-based provenance pipeline tracking cross-agent events, tool calls, and execution costs, with SHA-256 hash chains for tamper detection.
 - Worked on trace reconstruction and audit workflows, with live SSE streaming and a dashboard for visualizing agent decisions and execution timelines.
 
-[Repository](https://github.com/ElijahUmana/traceforge)
-
-### AI Navigation SDK
+### [AI Navigation SDK](https://github.com/nganhuongg/AI-Navigation-SDK)
 **Python · FastAPI · TypeScript · Dijkstra**
 
 A hospital journey assistant for elderly and mobility-impaired patients, combining OCR intake, Vietnamese voice assistance, care checklists, and indoor navigation.
@@ -72,9 +89,7 @@ A hospital journey assistant for elderly and mobility-impaired patients, combini
 - Implemented Dijkstra routing on a manually modeled multi-floor hospital graph, with elevator-prioritized paths for wheelchair users.
 - Connected OCR extraction to user confirmation and journey updates, with tests and staff escalation for uncertain outputs.
 
-[Repository](https://github.com/nganhuongg/AI-Navigation-SDK)
-
-### Vietnamese–English Speech Translation
+### [Vietnamese–English Speech Translation](https://github.com/nganhuongg/vietnamese-english-direct-translaction)
 **PyTorch · Whisper · Transformers · LoRA**
 
 A pipeline for translating Vietnamese speech directly into English text.
@@ -82,9 +97,7 @@ A pipeline for translating Vietnamese speech directly into English text.
 - Built training, validation, and decoding workflows; compared model sizes, learning rates, and decoding settings.
 - Investigated configuration mismatches and errors involving noise, overlapping speech, repetition, and named entities.
 
-[Repository](https://github.com/nganhuongg/vietnamese-english-direct-translaction)
-
-### Teacher Allocation Optimization
+### [Teacher Allocation Optimization](https://github.com/tony-buildd/Soda-hack)
 **C++ · Min-Cost Max-Flow · Flask · Next.js**
 
 Modeled teacher assignments across schools under staffing and travel-distance constraints.
@@ -92,9 +105,7 @@ Modeled teacher assignments across schools under staffing and travel-distance co
 - Implemented a min-cost max-flow solver using Bellman-Ford-based augmenting paths.
 - Reduced total travel distance by approximately 40% against a greedy baseline in tested simulated scenarios.
 
-[Repository](https://github.com/tony-buildd/Soda-hack)
-
-## 📂 More Projects
+## More Projects
 
 | Project | Focus |
 | --- | --- |
